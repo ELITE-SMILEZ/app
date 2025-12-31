@@ -1,7 +1,24 @@
 import { useEffect } from "react";
-import "@/App.css";
+import "./App.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import axios from "axios";
+import { Toaster } from "./components/ui/sonner";
+
+import EnvelopePage from "./pages/EnvelopePage";
+import SurprisePage from "./pages/SurprisePage";
+import LoveLetterPage from "./pages/LoveLetterPage";
+import GalleryPage from "./pages/GalleryPage";
+import ReasonsPage from "./pages/ReasonsPage";
+import HeartGamePage from "./pages/HeartGamePage";
+import QuizPage from "./pages/QuizPage";
+import PuzzlePage from "./pages/PuzzlePage";
+import GiftBoxPage from "./pages/GiftBoxPage";
+import TimelinePage from "./pages/TimelinePage";
+import KittenPuppyPage from "./pages/KittenPuppyPage";
+import LilyGardenPage from "./pages/LilyGardenPage";
+import StrangerThingsPage from "./pages/StrangerThingsPage";
+import FutureWishesPage from "./pages/FutureWishesPage";
+import FinalePage from "./pages/FinalePage";
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
@@ -20,21 +37,7 @@ const Home = () => {
     helloWorldApi();
   }, []);
 
-  return (
-    <div>
-      <header className="App-header">
-        <a
-          className="App-link"
-          href="https://emergent.sh"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img src="https://avatars.githubusercontent.com/in/1201222?s=120&u=2686cf91179bbafbc7a71bfbc43004cf9ae1acea&v=4" />
-        </a>
-        <p className="mt-5">Building something incredible ~!</p>
-      </header>
-    </div>
-  );
+  return <EnvelopePage />;
 };
 
 function App() {
@@ -42,11 +45,24 @@ function App() {
     <div className="App">
       <BrowserRouter>
         <Routes>
-          <Route path="/" element={<Home />}>
-            <Route index element={<Home />} />
-          </Route>
+          <Route path="/" element={<Home />} />
+          <Route path="/surprise" element={<SurprisePage />} />
+          <Route path="/love-letter" element={<LoveLetterPage />} />
+          <Route path="/gallery" element={<GalleryPage />} />
+          <Route path="/reasons" element={<ReasonsPage />} />
+          <Route path="/heart-game" element={<HeartGamePage />} />
+          <Route path="/quiz" element={<QuizPage />} />
+          <Route path="/puzzle" element={<PuzzlePage />} />
+          <Route path="/gift-box" element={<GiftBoxPage />} />
+          <Route path="/timeline" element={<TimelinePage />} />
+          <Route path="/kitten-puppy" element={<KittenPuppyPage />} />
+          <Route path="/lily-garden" element={<LilyGardenPage />} />
+          <Route path="/stranger-things" element={<StrangerThingsPage />} />
+          <Route path="/future-wishes" element={<FutureWishesPage />} />
+          <Route path="/finale" element={<FinalePage />} />
         </Routes>
       </BrowserRouter>
+      <Toaster />
     </div>
   );
 }
