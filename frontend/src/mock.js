@@ -36,23 +36,23 @@ export const loveReasons = [
 
 export const quizQuestions = [
   {
-    question: "What's my favorite flower?",
-    options: ["Roses", "Lilies", "Sunflowers", "Tulips"],
+    question: "My go-to drink",
+    options: ["Coke cherry", "Ginger ale", "Thums up", "Mixed fruit juice"],
     correct: 1
   },
   {
-    question: "Which show do I love binge-watching?",
-    options: ["Friends", "Stranger Things", "The Office", "Breaking Bad"],
+    question: "My fav car",
+    options: ["Jaguar E type 1970s", "Mercedes AMG GT", "Lamborghini Miura", "Bugatti bolide"],
+    correct: 0
+  },
+  {
+    question: "My fav show",
+    options: ["Brooklyn 99", "Stranger things", "Dexter", "Camp creataceous"],
     correct: 1
   },
   {
-    question: "What animals make my heart melt?",
-    options: ["Birds", "Kittens & Puppies", "Rabbits", "Fish"],
-    correct: 1
-  },
-  {
-    question: "What's my nickname?",
-    options: ["Sweetie", "Honey", "Bubbupie", "Angel"],
+    question: "My fav dog breed except golden",
+    options: ["siberian husky", "dachsund", "corgi", "maltipoo"],
     correct: 2
   }
 ];
