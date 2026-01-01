@@ -62,9 +62,7 @@ const SurprisePage = () => {
 
         <div className="bg-white/60 backdrop-blur-sm rounded-3xl p-8 mb-10 shadow-xl border border-pink-200">
           <p className="text-lg text-gray-700 leading-relaxed">
-            Today is all about celebrating YOU! I've prepared something special with lots of love, 
-            surprises, and fun activities just for you. Get ready for an adventure filled with 
-            sweet moments, games, and all the things that make you smile! ✨
+            I am so excited todays your birthday and I have planned lots for you to make your day specialll and only happiness and love allowed today my babyy enjoyy!!😉
           </p>
         </div>
 
@@ -73,7 +71,7 @@ const SurprisePage = () => {
           size="lg"
           className="bg-gradient-to-r from-pink-500 to-rose-500 hover:from-pink-600 hover:to-rose-600 text-white px-10 py-6 text-lg rounded-full shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300 font-medium group"
         >
-          Start the Journey
+          start za journey😍
           <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
         </Button>
       </div>
