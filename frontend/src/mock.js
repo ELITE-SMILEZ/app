@@ -61,24 +61,22 @@ export const memoryPhotos = [
   {
     id: 1,
     caption: "our first date",
-    placeholder: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=400&h=400&fit=crop"
+    placeholder: "https://images.unsplash.com/photo-1767276168396-eaeee864b6e8?q=80&w=2628&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
   },
   {
     id: 2,
     caption: "us being smash",
-    placeholder: "https://images.unsplash.com/photo-1495954484750-af469f2f9be5?w=400&h=400&fit=crop"
+    placeholder: "https://images.unsplash.com/photo-1767276168411-68805ff27787?q=80&w=1010&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
   },
   {
     id: 3,
     caption: "perfect couple💝",
-    placeholder: "https://images.unsplash.com/photo-1518568814500-bf0f8d125f46?w=400&h=400&fit=crop"
+    placeholder: "https://images.unsplash.com/photo-1767276168379-9a752ccba90c?q=80&w=784&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
   },
   {
     id: 4,
     caption: "marry me alr",
-    placeholder: "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=400&h=400&fit=crop"
-  }
-];
+    placeholder: "https://images.unsplash.com/photo-1767276224491-95f29c7fa668?q=80&w=790&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
 
 export const timelineEvents = [
   {
