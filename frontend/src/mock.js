@@ -60,33 +60,23 @@ export const quizQuestions = [
 export const memoryPhotos = [
   {
     id: 1,
-    caption: "Our first adventure together",
+    caption: "our first date",
     placeholder: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=400&h=400&fit=crop"
   },
   {
     id: 2,
-    caption: "That beautiful sunset",
+    caption: "us being smash",
     placeholder: "https://images.unsplash.com/photo-1495954484750-af469f2f9be5?w=400&h=400&fit=crop"
   },
   {
     id: 3,
-    caption: "Making memories",
+    caption: "perfect couple💝",
     placeholder: "https://images.unsplash.com/photo-1518568814500-bf0f8d125f46?w=400&h=400&fit=crop"
   },
   {
     id: 4,
-    caption: "Our happy moments",
+    caption: "marry me alr",
     placeholder: "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=400&h=400&fit=crop"
-  },
-  {
-    id: 5,
-    caption: "Forever and always",
-    placeholder: "https://images.unsplash.com/photo-1474552226712-ac0f0961a954?w=400&h=400&fit=crop"
-  },
-  {
-    id: 6,
-    caption: "You and me",
-    placeholder: "https://images.unsplash.com/photo-1524247108137-732e0f642303?w=400&h=400&fit=crop"
   }
 ];
 
