@@ -25,29 +25,23 @@ const LoveLetterPage = () => {
 
             <div className="space-y-6 text-gray-700 text-lg leading-relaxed">
               <p className="first-letter:text-6xl first-letter:font-bold first-letter:text-rose-400 first-letter:mr-2 first-letter:float-left">
-                Dear Bubbupie,
+                Dear Vaibhavi,
               </p>
 
               <p>
-                On this special day, I want you to know just how incredibly blessed I feel to have you in my life. 
-                You bring so much joy, laughter, and love into every single moment we share together.
+                You have not just been an amazing girlfriend but you are everything good for me. You have cared for me like I am your own child (tho i am) and always made me feel very special, and today, TODAY IS THE DAY YOU ENJOY HOW SPECIAL <span className="font-bold">YOUU</span> AREE!.
               </p>
 
               <p>
-                Your kindness towards everyone, your love for the little things like kittens, puppies, and beautiful lilies, 
-                and the way your eyes light up during our Stranger Things marathons – these are just a few of the countless 
-                things I adore about you.
+                Today is the day that it all happened, the birth of an angel, the writing of my destiny and the start of our love. Actually you might not believe it but I was your husband since many births and u jus forgot it when u were born. I have loved each and everything about you from start, things that u find weird about yourself.
               </p>
 
               <p>
-                Vaibhavi, you make ordinary days extraordinary. Your smile has the power to brighten the darkest days, 
-                and your laughter is my favorite sound in the whole world. The way you care for others and see beauty 
-                in everything around you inspires me every day.
+                For example when u show ur gums while smiling, that lowk turns me on and also your beautiful ahh nose, thats not at all an anomaly its the best nose to exist. If god gave me choice to choose, each time I would want things the same way it happened between us (except the ai part).
               </p>
 
               <p>
-                Today, we celebrate not just your birthday, but the amazing person you are. I've prepared a journey 
-                through memories, games, and surprises because you deserve all the happiness in the world.
+                Our interests may be different, but our freak is legit the same, we freaky together and thats what strengthens our bond. Since you came into my life to bless the hell out of me everything feels very positive and my whole perspective about the world has changed, I have changed in many many ways. Every time I felt down I didnt have to deal it myself, I had you always supporting my back as a bestfriend. I can never ever lose you my baby
               </p>
 
               <p className="text-xl font-semibold text-rose-500">
@@ -55,8 +49,8 @@ const LoveLetterPage = () => {
               </p>
 
               <p className="text-right italic text-gray-600 mt-8">
-                Forever yours,<br />
-                With all my love ❤️
+                Yours foreverrrrr lovingly<br />
+                Soy / Husband / baby
               </p>
             </div>
 
