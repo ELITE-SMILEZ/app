@@ -88,13 +88,13 @@ export const timelineEvents = [
   },
   {
     date: "Our First Date",
-    title: "Magic in the Air",
+    title: "We Kissed for the First Time",
     description: "I knew you were special"
   },
   {
     date: "Special Moments",
-    title: "Growing Together",
-    description: "Every day with you is a gift"
+    title: "Car Cuddles",
+    description: "and blowjob"
   },
   {
     date: "Today",
