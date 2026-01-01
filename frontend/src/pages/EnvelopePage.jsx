@@ -36,13 +36,9 @@ const EnvelopePage = () => {
             />
           </div>
 
-          <h1 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6 tracking-tight">
-            You've Got a Special Message
+          <h1 className="text-4xl md:text-5xl font-bold text-gray-800 mb-10 tracking-tight">
+            Oohlala theres sum in there👀
           </h1>
-
-          <p className="text-lg md:text-xl text-gray-600 mb-10 max-w-md mx-auto leading-relaxed">
-            Something magical is waiting for you inside...
-          </p>
 
           <Button
             onClick={handleOpen}
@@ -50,7 +46,7 @@ const EnvelopePage = () => {
             size="lg"
             className="bg-gradient-to-r from-pink-400 to-rose-400 hover:from-pink-500 hover:to-rose-500 text-white px-10 py-6 text-lg rounded-full shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300 font-medium"
           >
-            {isOpening ? 'Opening...' : 'Click Here to Open'}
+            {isOpening ? 'Opening...' : 'click here bubu'}
           </Button>
         </div>
       </div>
