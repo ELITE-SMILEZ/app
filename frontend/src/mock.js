@@ -111,39 +111,39 @@ export const timelineEvents = [
 export const virtualGifts = [
   {
     id: 1,
-    name: "A Bouquet of Lilies",
-    icon: "flower-2",
-    message: "Fresh lilies, just for you"
+    name: "Unlimited Kisses",
+    icon: "heart",
+    message: "Forever and always"
   },
   {
     id: 2,
-    name: "Infinite Hugs",
+    name: "1 Billion Hugs",
     icon: "heart",
-    message: "Unlimited hugs whenever you need them"
+    message: "Wrapped in love"
   },
   {
     id: 3,
-    name: "Movie Night Pass",
-    icon: "tv",
-    message: "Stranger Things marathon, your choice!"
+    name: "Many Lip Products😍",
+    icon: "sparkles",
+    message: "All the gloss and colors you love"
   },
   {
     id: 4,
-    name: "Kitten Cuddles",
-    icon: "cat",
-    message: "All the kitten videos you want"
+    name: "1 Year of Obeying You",
+    icon: "crown",
+    message: "Your wish is my command"
   },
   {
     id: 5,
-    name: "Sweet Dreams",
-    icon: "moon",
-    message: "Goodnight messages every night"
+    name: "Photos of Me as You Want",
+    icon: "camera",
+    message: "Fr anything you ask"
   },
   {
     id: 6,
-    name: "Adventure Ticket",
-    icon: "map",
-    message: "New adventures waiting for us"
+    name: "1 Day of Not Teasing You",
+    icon: "smile",
+    message: "Just one peaceful day hehe"
   }
 ];
 
